@@ -8,13 +8,13 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: actions/checkout@v3
+      - name: Checkout repository
         uses: actions/checkout@v7
 
-      - name: QEMU
+      - name: Set up QEMU
         uses: docker/setup-qemu-action@v4
   
-      - name: Buildx
+      - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v4
 
       - name: Login to Docker Registry
